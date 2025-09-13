@@ -1,0 +1,331 @@
+[
+  {
+    "model": "review.genre",
+    "pk": 1,
+    "fields": {
+      "name": "Action"
+    }
+  },
+  {
+    "model": "review.genre",
+    "pk": 2,
+    "fields": {
+      "name": "Drama"
+    }
+  },
+  {
+    "model": "review.genre",
+    "pk": 3,
+    "fields": {
+      "name": "Sci-Fi"
+    }
+  },
+  {
+    "model": "review.genre",
+    "pk": 4,
+    "fields": {
+      "name": "Comedy"
+    }
+  },
+  {
+    "model": "review.genre",
+    "pk": 5,
+    "fields": {
+      "name": "Thriller"
+    }
+  },
+  {
+    "model": "review.genre",
+    "pk": 6,
+    "fields": {
+      "name": "Romance"
+    }
+  },
+
+  {
+    "model": "review.movie",
+    "pk": 1,
+    "fields": {
+      "title": "Edge of Tomorrow",
+      "description": "A soldier relives the same day in a war against aliens and becomes a better fighter each loop.",
+      "actors": "Tom Cruise, Emily Blunt",
+      "released_at": "2014-05-28",
+      "created_at": "2024-02-01T10:00:00Z",
+      "genres": [1, 3]
+    }
+  },
+  {
+    "model": "review.movie",
+    "pk": 2,
+    "fields": {
+      "title": "Moonlight",
+      "description": "A young man's journey to manhood and self-discovery across three defining chapters of his life.",
+      "actors": "Mahershala Ali, Naomie Harris",
+      "released_at": "2016-10-21",
+      "created_at": "2024-02-01T10:05:00Z",
+      "genres": [2]
+    }
+  },
+  {
+    "model": "review.movie",
+    "pk": 3,
+    "fields": {
+      "title": "Interstellar",
+      "description": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+      "actors": "Matthew McConaughey, Anne Hathaway",
+      "released_at": "2014-11-07",
+      "created_at": "2024-02-01T10:10:00Z",
+      "genres": [3, 2]
+    }
+  },
+  {
+    "model": "review.movie",
+    "pk": 4,
+    "fields": {
+      "title": "The Grand Budapest Hotel",
+      "description": "Adventures of a legendary concierge at a famous European hotel between the wars.",
+      "actors": "Ralph Fiennes, Tony Revolori",
+      "released_at": "2014-03-28",
+      "created_at": "2024-02-01T10:15:00Z",
+      "genres": [4, 2]
+    }
+  },
+  {
+    "model": "review.movie",
+    "pk": 5,
+    "fields": {
+      "title": "Parasite",
+      "description": "A darkly comic thriller about class, greed and a poor family scheming to work for a wealthy household.",
+      "actors": "Song Kang-ho, Lee Sun-kyun",
+      "released_at": "2019-05-30",
+      "created_at": "2024-02-01T10:20:00Z",
+      "genres": [5, 2]
+    }
+  },
+  {
+    "model": "review.movie",
+    "pk": 6,
+    "fields": {
+      "title": "The Dark Knight",
+      "description": "Batman faces the Joker, a criminal mastermind who plunges Gotham into chaos.",
+      "actors": "Christian Bale, Heath Ledger",
+      "released_at": "2008-07-18",
+      "created_at": "2024-02-01T10:25:00Z",
+      "genres": [1, 5]
+    }
+  },
+  {
+    "model": "review.movie",
+    "pk": 7,
+    "fields": {
+      "title": "La La Land",
+      "description": "An aspiring actress and a jazz musician navigate love and career choices in Los Angeles.",
+      "actors": "Ryan Gosling, Emma Stone",
+      "released_at": "2016-12-09",
+      "created_at": "2024-02-01T10:30:00Z",
+      "genres": [6, 2]
+    }
+  },
+  {
+    "model": "review.movie",
+    "pk": 8,
+    "fields": {
+      "title": "Inception",
+      "description": "A thief who steals corporate secrets through dream-sharing technology must plant an idea into a target's mind.",
+      "actors": "Leonardo DiCaprio, Joseph Gordon-Levitt",
+      "released_at": "2010-07-16",
+      "created_at": "2024-02-01T10:35:00Z",
+      "genres": [3, 1]
+    }
+  },
+  {
+    "model": "review.movie",
+    "pk": 9,
+    "fields": {
+      "title": "The Farewell",
+      "description": "A Chinese-American family returns to China under the guise of a fake wedding to stealthily say goodbye to their beloved matriarch.",
+      "actors": "Awkwafina, Zhao Shuzhen",
+      "released_at": "2019-07-12",
+      "created_at": "2024-02-01T10:40:00Z",
+      "genres": [2]
+    }
+  },
+  {
+    "model": "review.movie",
+    "pk": 10,
+    "fields": {
+      "title": "Get Out",
+      "description": "A young African-American man visits his white girlfriend's family and uncovers a disturbing secret.",
+      "actors": "Daniel Kaluuya, Allison Williams",
+      "released_at": "2017-02-24",
+      "created_at": "2024-02-01T10:45:00Z",
+      "genres": [5, 2]
+    }
+  },
+
+  {
+    "model": "review.review",
+    "pk": 1,
+    "fields": {
+      "movie": 1,
+      "reviewer": "Alex",
+      "rating": 8,
+      "content": "Great sci-fi action loop and strong lead performances.",
+      "created_at": "2024-02-02T08:00:00Z"
+    }
+  },
+  {
+    "model": "review.review",
+    "pk": 2,
+    "fields": {
+      "movie": 1,
+      "reviewer": "Priya",
+      "rating": 9,
+      "content": "Loved Emily Blunt's performance — smart, thrilling and fun.",
+      "created_at": "2024-02-02T09:00:00Z"
+    }
+  },
+  {
+    "model": "review.review",
+    "pk": 3,
+    "fields": {
+      "movie": 2,
+      "reviewer": "Carlos",
+      "rating": 9,
+      "content": "Powerful, intimate storytelling. One of the best dramas of recent years.",
+      "created_at": "2024-02-03T11:30:00Z"
+    }
+  },
+  {
+    "model": "review.review",
+    "pk": 4,
+    "fields": {
+      "movie": 3,
+      "reviewer": "Meera",
+      "rating": 10,
+      "content": "Ambitious and emotional — visually stunning and thoughtful.",
+      "created_at": "2024-02-03T12:00:00Z"
+    }
+  },
+  {
+    "model": "review.review",
+    "pk": 5,
+    "fields": {
+      "movie": 3,
+      "reviewer": "Rahul",
+      "rating": 9,
+      "content": "Complex sci-fi with heart. Loved the score and visuals.",
+      "created_at": "2024-02-03T12:45:00Z"
+    }
+  },
+  {
+    "model": "review.review",
+    "pk": 6,
+    "fields": {
+      "movie": 4,
+      "reviewer": "Ananya",
+      "rating": 8,
+      "content": "Wes Anderson's style at its best — whimsical and precise.",
+      "created_at": "2024-02-04T09:20:00Z"
+    }
+  },
+  {
+    "model": "review.review",
+    "pk": 7,
+    "fields": {
+      "movie": 5,
+      "reviewer": "Sandeep",
+      "rating": 10,
+      "content": "A brilliant social thriller — masterful and unsettling.",
+      "created_at": "2024-02-05T14:00:00Z"
+    }
+  },
+  {
+    "model": "review.review",
+    "pk": 8,
+    "fields": {
+      "movie": 5,
+      "reviewer": "Rina",
+      "rating": 9,
+      "content": "Sharp script and fantastic ensemble acting.",
+      "created_at": "2024-02-05T14:45:00Z"
+    }
+  },
+  {
+    "model": "review.review",
+    "pk": 9,
+    "fields": {
+      "movie": 6,
+      "reviewer": "Dev",
+      "rating": 10,
+      "content": "Heath Ledger's Joker is unforgettable — intense and terrifying.",
+      "created_at": "2024-02-06T10:10:00Z"
+    }
+  },
+  {
+    "model": "review.review",
+    "pk": 10,
+    "fields": {
+      "movie": 7,
+      "reviewer": "Lata",
+      "rating": 8,
+      "content": "Charming and bittersweet — great music and chemistry.",
+      "created_at": "2024-02-06T11:00:00Z"
+    }
+  },
+  {
+    "model": "review.review",
+    "pk": 11,
+    "fields": {
+      "movie": 8,
+      "reviewer": "Arjun",
+      "rating": 9,
+      "content": "Mind-bending and brilliantly executed — Nolan at his peak.",
+      "created_at": "2024-02-07T09:00:00Z"
+    }
+  },
+  {
+    "model": "review.review",
+    "pk": 12,
+    "fields": {
+      "movie": 8,
+      "reviewer": "Sofia",
+      "rating": 8,
+      "content": "Complex plot but hugely entertaining; great ensemble cast.",
+      "created_at": "2024-02-07T09:30:00Z"
+    }
+  },
+  {
+    "model": "review.review",
+    "pk": 13,
+    "fields": {
+      "movie": 9,
+      "reviewer": "Nina",
+      "rating": 9,
+      "content": "Tender, funny and moving — a warm family story.",
+      "created_at": "2024-02-08T08:00:00Z"
+    }
+  },
+  {
+    "model": "review.review",
+    "pk": 14,
+    "fields": {
+      "movie": 10,
+      "reviewer": "Vik",
+      "rating": 9,
+      "content": "Sharp social commentary wrapped in horror — very effective.",
+      "created_at": "2024-02-09T10:00:00Z"
+    }
+  },
+  {
+    "model": "review.review",
+    "pk": 15,
+    "fields": {
+      "movie": 10,
+      "reviewer": "Maya",
+      "rating": 8,
+      "content": "Tense and clever with a great central performance.",
+      "created_at": "2024-02-09T11:15:00Z"
+    }
+  }
+]

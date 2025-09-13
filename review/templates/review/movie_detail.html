@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}{{ movie.title }}{% endblock %}
+
+{% block content %}
+  <h1>{{ movie.title }}</h1>
+
+  <div class="mb-3">
+    <p><strong>Actors:</strong> {{ movie.actors }}</p>
+    <p><strong>Released:</strong> {{ movie.released_at|date:"j M Y" }}</p>
+    <p><strong>Genres:</strong>
+      {% for g in movie.genres.all %}
+        {{ g.name }}{% if not forloop.last %}, {% endif %}
+      {% empty %}
+        –
+      {% endfor %}
+    </p>
+    <p>{{ movie.description }}</p>
+  </div>
+
+  <hr>
+
+  <h3 class="mt-4">Reviews</h3>
+  <div class="list-group">
+    {% for r in reviews %}
+      <div class="list-group-item">
+        <div class="d-flex justify-content-between">
+          <div>
+            <strong>{{ r.reviewer }}</strong>
+            <p class="mb-1">{{ r.content }}</p>
+          </div>
+          <div class="text-end">
+            <span class="badge bg-primary">{{ r.rating }}/10</span><br>
+            <small class="text-muted">{{ r.created_at|date:"j M Y, H:i" }}</small>
+          </div>
+        </div>
+      </div>
+    {% empty %}
+      <div class="list-group-item">No reviews yet.</div>
+    {% endfor %}
+  </div>
+
+  <p class="mt-3">
+    <a href="{% url 'movie_list' %}" class="btn btn-outline-secondary">← Back to movies</a>
+  </p>
+{% endblock %}
